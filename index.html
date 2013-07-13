@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Try HTML Input Range</title>
+</head>
+<body>
+<label for="volume">Volume:</label>
+<input type="range" id="volume" name="volume" min="0" max="11">
+<label for="volume-value">(value: <span id="volume-value">50</span>)</label>
+<script>
+var slider = document.getElementById("volume");
+var output = document.getElementById("volume-value");
+output.innerHTML = slider.value;
+slider.oninput = function() {
+  output.innerHTML = this.value;
+}
+</script>
+</body>
+</html>
